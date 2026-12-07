@@ -1,0 +1,165 @@
+/* ==================================
+   TASK 1: BASIC SELECTORS
+================================== */
+
+/* 1. Universal Selector */
+* {
+    margin: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+/* 2. Element Selector */
+body {
+    background-color: #eaf2f8;
+    font-family: Arial, sans-serif;
+}
+
+/* 3. Class Selector */
+.highlight {
+    color: blue;
+    background-color: lightyellow;
+}
+
+/* 4. ID Selector */
+#special {
+    color: red;
+    font-weight: bold;
+}
+
+/* 5. Group Selector */
+h1, h2, h3 {
+    color: darkblue;
+}
+
+/* Div Styling */
+.box {
+    background-color: lightblue;
+    border: 2px solid blue;
+    padding: 15px;
+    margin: 10px;
+}
+
+
+/* ==================================
+   TASK 2: COMBINATOR SELECTORS
+================================== */
+
+/* 1. Descendant Selector */
+.parent p {
+    color: purple;
+}
+
+/* 2. Child Selector */
+.parent > p {
+    background-color: lightyellow;
+}
+
+/* 3. General Sibling Selector */
+.siblings h3 ~ p {
+    color: green;
+    background-color: #d5f5e3;
+}
+
+/* 4. Adjacent Sibling Selector */
+.siblings h3 + p {
+    font-weight: bold;
+    color: red;
+}
+
+
+/* ==================================
+   TASK 3: PSEUDO-CLASSES
+================================== */
+
+/* Hover */
+.hover-btn:hover {
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+
+/* Active */
+.active-btn:active {
+    background-color: orange;
+    color: black;
+}
+
+/* Focus */
+input:focus {
+    border: 3px solid blue;
+    outline: none;
+    background-color: lightyellow;
+}
+
+/* First Child */
+.subjects li:first-child {
+    color: red;
+}
+
+/* Last Child */
+.subjects li:last-child {
+    color: blue;
+}
+
+/* Nth Child */
+.subjects li:nth-child(3) {
+    color: green;
+    font-weight: bold;
+}
+
+/* Checked */
+input[type="checkbox"]:checked {
+    accent-color: green;
+}
+
+/* Disabled */
+button:disabled {
+    background-color: gray;
+    color: white;
+    cursor: not-allowed;
+}
+
+
+/* ==================================
+   TASK 4: PSEUDO-ELEMENTS
+================================== */
+
+/* Before */
+.before-after::before {
+    content: "START: ";
+    color: green;
+    font-weight: bold;
+}
+
+/* After */
+.before-after::after {
+    content: " :END";
+    color: red;
+    font-weight: bold;
+}
+
+/* First Letter */
+.first-letter::first-letter {
+    color: red;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* First Line */
+.first-line::first-line {
+    color: blue;
+    font-weight: bold;
+}
+
+/* Selection */
+::selection {
+    background-color: yellow;
+    color: red;
+}
+
+/* Placeholder */
+input::placeholder {
+    color: gray;
+    font-style: italic;
+}
